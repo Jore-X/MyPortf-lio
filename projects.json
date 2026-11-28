@@ -17,7 +17,7 @@
         }
       },
       {
-        "name": "JS",
+        "name": "JavaScript",
         "colors": {
           "background": "rgba(247, 222, 30, 0.2)",
           "color": "#f7df1e"
@@ -43,7 +43,7 @@
         }
       },
       {
-        "name": "JS",
+        "name": "JavaScript",
         "colors": {
           "background": "rgba(247, 222, 30, 0.2)",
           "color": "#f7df1e"
@@ -62,7 +62,7 @@
     },
     "technologies": [
       {
-        "name": "JS",
+        "name": "JavaScript",
         "colors": {
           "background": "rgba(247, 222, 30, 0.2)",
           "color": "#f7df1e"
@@ -85,6 +85,39 @@
     ]
   },
   {
+    "title": "Sistema de PetShop",
+    "details": "Sistema de gerenciamento de pets com cadastro, edição, remoção, busca e paginação de registros, utilizando armazenamento local no navegador.",
+    "image": "./assets/img/imagem-projetos/petshop.webp",
+    "category": "aplicação web",
+    "links": {
+      "live": "https://softpet-petshop.vercel.app/",
+      "github": "https://github.com/Jore-X/softpet-petshop"
+    },
+    "technologies": [
+      {
+        "name": "React",
+        "colors": {
+          "background": "rgba(97, 218, 251, 0.2)",
+          "color": "#61dafb"
+        }
+      },
+      {
+        "name": "JavaScript",
+        "colors": {
+          "background": "rgba(247, 222, 30, 0.2)",
+          "color": "#f7df1e"
+        }
+      },
+      {
+        "name": "Vite",
+        "colors": {
+          "background": "rgba(189, 52, 254, 0.2)",
+          "color": "#bd34fe"
+        }
+      }
+    ]
+  },
+  {
     "title": "Gerador de Páginas Simples",
     "details": "Ferramenta que gera páginas simples a partir de um prompt, usando Inteligência Artificial.",
     "image": "./assets/img/imagem-projetos/gerador-de-sites.webp",
@@ -95,7 +128,7 @@
     },
     "technologies": [
       {
-        "name": "JS",
+        "name": "JavaScript",
         "colors": {
           "background": "rgba(247, 222, 30, 0.2)",
           "color": "#f7df1e"
@@ -121,7 +154,7 @@
     },
     "technologies": [
       {
-        "name": "JS",
+        "name": "JavaScript",
         "colors": {
           "background": "rgba(247, 222, 30, 0.2)",
           "color": "#f7df1e"
@@ -154,7 +187,7 @@
         }
       },
       {
-        "name": "JS",
+        "name": "JavaScript",
         "colors": {
           "background": "rgba(247, 222, 30, 0.2)",
           "color": "#f7df1e"
@@ -206,7 +239,7 @@
         }
       },
       {
-        "name": "JS",
+        "name": "JavaScript",
         "colors": {
           "background": "rgba(247, 222, 30, 0.2)",
           "color": "#f7df1e"
@@ -232,7 +265,7 @@
         }
       },
       {
-        "name": "JS",
+        "name": "JavaScript",
         "colors": {
           "background": "rgba(247, 222, 30, 0.2)",
           "color": "#f7df1e"
